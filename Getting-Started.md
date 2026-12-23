@@ -1,6 +1,6 @@
 # Getting Started
 
-The [MHFU Reunited browser patcher](https://kolyn090.github.io/MHFU-Reunited/) creates a patched copy of Monster Hunter Freedom Unite for iOS. It does not install the game or supply the original IPA. Japanese is available as an option for iPad Air 11-inch. MHnet and Cheats are not included in the current public patcher.
+The [MHFU Reunited browser patcher](https://kolyn090.github.io/MHFU-Reunited/) creates a patched copy of Monster Hunter Freedom Unite for iOS. It does not install the game or supply the original IPA. Japanese is available as an option. MHnet and Cheats are not included in the current public patcher.
 
 ## What you need
 
@@ -24,10 +24,10 @@ The patching work happens in your browser tab. Your selected IPA is not uploaded
 
 ## Add Japanese (optional)
 
-Japanese is available for the **iPad Air 11-inch** profile only. You don't need any other file.
+Japanese is available for all device profiles. It is off by default, and you don't need any other file. It was tested on an iPad Air (M2) and an iPhone 12. See [Device Compatibility](https://github.com/Kolyn090/MHFU-Reunited/wiki/Device-Compatibility#japanese-language) for the other models.
 
 1. Back up your save.
-2. Choose your IPA and select **iPad Air 11-inch**.
+2. Choose your IPA and select your device profile.
 3. Turn on **Add Japanese (日本語)**, then patch, sign and install as above. If you update an existing game, use the same app identity and don't delete the game first, because that also deletes its save.
 4. Choose 日本語 in OPTIONS. A new installation asks for the language at the first start.
 
@@ -48,7 +48,7 @@ The patcher applies a set of improvements for your chosen device profile. Apart 
 | IPA is still encrypted | Use a supported decrypted copy of your own game. |
 | Unknown binary, version mismatch or unexpected patch bytes | Check the source version and edition. Start with the original supported IPA rather than an arbitrary modified file. Do not force the patch. |
 | Unsupported archive or Info.plist | Use the original supported archive structure. The browser patcher does not support ZIP64 input or an XML source Info.plist. |
-| Japanese is not offered | Select the iPad Air 11-inch profile. The other profiles do not have it yet. |
+| Japanese is not offered | Reload the page to get the newest version of the patcher. |
 | Browser runs out of memory or fails to download | Use a desktop Chromium-based browser and make sure there is sufficient memory and storage. |
 | Installation or signing fails | Check your sideloading method and iOS requirements. Do not delete an existing installation to solve the problem until the save is backed up. |
 

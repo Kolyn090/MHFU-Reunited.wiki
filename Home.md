@@ -8,7 +8,7 @@ The idea is to make it easier to return to a game I enjoy without unnecessarily 
 
 ## What can I use today?
 
-You can use the [browser patcher](https://kolyn090.github.io/MHFU-Reunited/) with a supported, decrypted copy of the international iOS game, version 1.00.11. It includes changes to the interface, touch controls and graphics processing. The largest additional layout improvements were developed on the iPad Air 11-inch (M2). Japanese (日本語) is available as an optional language for the iPad Air 11-inch profile.
+You can use the [browser patcher](https://kolyn090.github.io/MHFU-Reunited/) with a supported, decrypted copy of the international iOS game, version 1.00.11. It includes changes to the interface, touch controls and graphics processing. The largest additional layout improvements were developed on the iPad Air 11-inch (M2). Japanese (日本語) is available as an optional language for all device profiles.
 
 - [Getting Started](https://github.com/Kolyn090/MHFU-Reunited/wiki/Getting-Started) — prepare, patch and install your game.
 - [Device Compatibility](https://github.com/Kolyn090/MHFU-Reunited/wiki/Device-Compatibility) — find a device profile and check what has been tested.

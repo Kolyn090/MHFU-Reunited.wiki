@@ -2,7 +2,7 @@
 
 ## What can I download today?
 
-The public patch for the supported international iOS version. The [browser patcher](https://kolyn090.github.io/MHFU-Reunited/) includes interface, touch-control and power-efficiency improvements, and an optional Japanese language for the iPad Air 11-inch profile. MHnet and Cheats are not publicly available.
+The public patch for the supported international iOS version. The [browser patcher](https://kolyn090.github.io/MHFU-Reunited/) includes interface, touch-control and power-efficiency improvements, and an optional Japanese language. MHnet and Cheats are not publicly available.
 
 ## Can I use the patch on a newer device?
 
@@ -18,7 +18,7 @@ It requires the original supported decrypted international iOS 1.00.11 game. An 
 
 ## Can I play in Japanese?
 
-Yes, on the international iOS version with the iPad Air 11-inch profile. Turn on **Add Japanese (日本語)** in the browser patcher. This is not the same as compatibility with the separate Japanese edition, its saves or regional multiplayer differences. See [Localization](https://github.com/Kolyn090/MHFU-Reunited/wiki/Localization), including plans for Chinese.
+Yes, on the international iOS version. Turn on **Add Japanese (日本語)** in the browser patcher. It was tested on an iPad Air (M2) and an iPhone 12, and only checked on a computer for the other models. This is not the same as compatibility with the separate Japanese edition, its saves or regional multiplayer differences. See [Localization](https://github.com/Kolyn090/MHFU-Reunited/wiki/Localization), including plans for Chinese.
 
 ## Will online training be supported?
 
