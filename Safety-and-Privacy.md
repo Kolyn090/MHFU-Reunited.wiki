@@ -12,7 +12,7 @@ Use the patch at your own risk and always [back up your save files](https://gith
 
 The current browser patcher processes the selected IPA locally in the browser tab. It does not upload the IPA or modify the original file. You still load the website and its resources from GitHub Pages, and signing or sideloading is handled by your chosen tools. The local patching claim does not mean that the website, your browser or third-party installation services have no network activity.
 
-The project does not supply the original game IPA or standalone original game resources. Users must provide their own copy. All rights to the game and its assets belong to their respective copyright holders; the screenshots in this Wiki illustrate development and gameplay.
+The project does not supply the original game IPA. Users must provide their own copy. The optional Japanese language support contains original Japanese game text by Capcom and changes to the game's language selection picture. Capcom has not approved or endorsed this. All rights to the game and its assets belong to their respective copyright holders; the screenshots in this Wiki illustrate development and gameplay.
 
 ## Multiplayer and Hall Chat
 

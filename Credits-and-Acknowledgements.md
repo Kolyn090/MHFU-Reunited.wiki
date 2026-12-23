@@ -4,7 +4,7 @@ I've been able to work on MHFU Reunited because so many other people have spent 
 
 ## The original game and the foundation
 
-First of all, thank you to **Capcom** for making Monster Hunter Freedom Unite and bringing it to iOS. It's a game I still enjoy coming back to many years later.
+First of all, thank you to **Capcom** for making Monster Hunter Freedom Unite and bringing it to iOS. It's a game I still enjoy coming back to many years later. Most of the text in the optional Japanese language is Capcom's own.
 
 A special thank you to **[Fairuzzzzz, the creator of FUPatch](https://github.com/Fairuzzzzz/FUPatch)**. MHFU Reunited builds on FUPatch's work on iOS screen layouts, safe areas, analog controls, controller support and browser-based patching. Without that head start, I would have had a much longer road just to get the game playing comfortably on an iPad.
 
@@ -19,7 +19,7 @@ A special thank you to **[Fairuzzzzz, the creator of FUPatch](https://github.com
 - **[MHForever](https://github.com/Mango77x/MHForever)** — Mango77x and contributors for documenting multiplayer communication and quest behavior.
 - **[mhfu-re](https://github.com/SiD3W4y/mhfu-re)** — SiD3W4y for research into the game's structures.
 - **[Tutikumo](https://github.com/Aoyagi01/Tutikumo)** — Aoyagi01 for technical reference material about how the game runs.
-- **[FUComplete](https://fucomplete.github.io/)** — its contributors for the quest catalog and information about game editions.
+- **[FUComplete](https://fucomplete.github.io/)** — its contributors for the quest catalog and information about game editions, and for [FUCTool](https://github.com/FUComplete/FUCTool), whose published file information helped with the Japanese text.
 
 I've also learned from the work behind [mhfu_damage_numbers](https://github.com/pggkun/mhfu_damage_numbers), [mh-psp-memory-map](https://github.com/MEKCCK/mh-psp-memory-map), [mhp3-cheats](https://github.com/9r3i/mhp3-cheats), and the many people who have shared their knowledge through guides and the [PPSSPP forums](https://forums.ppsspp.org/).
 
@@ -56,4 +56,4 @@ Here are the licenses identified so far:
 - **Save tools:** the historical Podroid save-tools component is GPL-3.0-or-later, distinct from the parent project's MPL-2.0 license. MHFU Save Viewer and mhp2g-patterns are MIT; mhef is GPL-3.0-or-later. The separate development save inspector and migration prototype have GPL-3.0-or-later obligations, including applicable source, notices and build information if distributed. Neither is distributed with the current browser patcher.
 - **Browser patcher:** React, React DOM, Radix UI, fflate, Tailwind CSS, clsx and tailwind-merge are MIT; Lucide is ISC; class-variance-authority is Apache-2.0. TypeScript is Apache-2.0 and Vite is MIT.
 
-Some questions still need review, including FUPatch's applicable license or redistribution permission, the terms of research references such as mhfu-re and FUComplete, the provenance of shadcn/ui components, and the exact notices for dependencies included in the distributed patcher. The license and redistribution questions around localization resources also remain open. Acknowledgement here is not a substitute for software license notices or permission to redistribute. This isn't a complete distribution-license audit.
+Some questions still need review, including FUPatch's applicable license or redistribution permission, the terms of research references such as mhfu-re and FUComplete, the provenance of shadcn/ui components, and the exact notices for dependencies included in the distributed patcher. The license and redistribution questions around localization resources also remain open. The Japanese text and the changed language selection picture are based on material by Capcom, and no permission has been obtained. Acknowledgement here is not a substitute for software license notices or permission to redistribute. This isn't a complete distribution-license audit.

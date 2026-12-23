@@ -10,8 +10,8 @@ These are the things I'd like to work on next. They are future directions, not p
 | MHnet | Continue compatibility and safety work and test the complete multiplayer build before deciding on a public release. |
 | Multiplayer reliability | Test more hosting combinations, connection-loss recovery, long sessions and remaining gameplay interactions. |
 | Hall Chat | Basic chat works in private tests. Check more situations and privacy behavior. |
-| Japanese localization | Test the combined Japanese build in game and work on remaining language-selection and missing-resource issues. |
-| Chinese localization | Start with Simplified Chinese, after the Japanese public release. No Chinese language pack has been made yet. |
+| Japanese localization | Available for iPad Air 11-inch. Collect corrections, test more of the game and look into iPhone support. |
+| Chinese localization | Start with Simplified Chinese. No Chinese language pack has been made yet. |
 | Cross-region gameplay | Explore whether hunters using different regional game editions could play together. Compatibility has not been established. |
 | Cheats | Private experimental work is on hold while I focus on other improvements. |
 | Save compatibility | Keep the iOS Files migration working and check that saves are preserved through updates. |

@@ -2,7 +2,7 @@
 
 ## What can I download today?
 
-The public patch for the supported international iOS version. The [browser patcher](https://kolyn090.github.io/MHFU-Reunited/) includes interface, touch-control and power-efficiency improvements. MHnet, the experimental Japanese addition and Cheats are not publicly available.
+The public patch for the supported international iOS version. The [browser patcher](https://kolyn090.github.io/MHFU-Reunited/) includes interface, touch-control and power-efficiency improvements, and an optional Japanese language for the iPad Air 11-inch profile. MHnet and Cheats are not publicly available.
 
 ## Can I use the patch on a newer device?
 
@@ -16,9 +16,9 @@ The private MHnet build has successfully recognized and saved a hunter copied di
 
 It requires the original supported decrypted international iOS 1.00.11 game. An encrypted, differently modified or unsupported regional build may be rejected even if its version number looks right. See [Getting Started](https://github.com/Kolyn090/MHFU-Reunited/wiki/Getting-Started) for troubleshooting. The project does not provide downloads of the game.
 
-## Will the Japanese game be supported?
+## Can I play in Japanese?
 
-Japanese localization of the international iOS version is in development. This is not the same as compatibility with the separate Japanese edition, its saves or regional multiplayer differences. See [Localization](https://github.com/Kolyn090/MHFU-Reunited/wiki/Localization), including plans for Chinese.
+Yes, on the international iOS version with the iPad Air 11-inch profile. Turn on **Add Japanese (日本語)** in the browser patcher. This is not the same as compatibility with the separate Japanese edition, its saves or regional multiplayer differences. See [Localization](https://github.com/Kolyn090/MHFU-Reunited/wiki/Localization), including plans for Chinese.
 
 ## Will online training be supported?
 

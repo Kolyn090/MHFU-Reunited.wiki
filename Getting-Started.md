@@ -1,6 +1,6 @@
 # Getting Started
 
-The [MHFU Reunited browser patcher](https://kolyn090.github.io/MHFU-Reunited/) creates a patched copy of Monster Hunter Freedom Unite for iOS. It does not install the game or supply the original IPA. MHnet, experimental Japanese localization and Cheats are not included in the current public patcher.
+The [MHFU Reunited browser patcher](https://kolyn090.github.io/MHFU-Reunited/) creates a patched copy of Monster Hunter Freedom Unite for iOS. It does not install the game or supply the original IPA. Japanese is available as an option for iPad Air 11-inch. MHnet and Cheats are not included in the current public patcher.
 
 ## What you need
 
@@ -22,13 +22,24 @@ Back up any existing save **before** installing or updating the game. See [Save 
 
 The patching work happens in your browser tab. Your selected IPA is not uploaded to a server, and the original file is not modified. The website itself is served by GitHub Pages.
 
+## Add Japanese (optional)
+
+Japanese is available for the **iPad Air 11-inch** profile only. You don't need any other file.
+
+1. Back up your save.
+2. Choose your IPA and select **iPad Air 11-inch**.
+3. Turn on **Add Japanese (日本語)**, then patch, sign and install as above. If you update an existing game, use the same app identity and don't delete the game first, because that also deletes its save.
+4. Choose 日本語 in OPTIONS. A new installation asks for the language at the first start.
+
+To go back, choose one of the original languages in OPTIONS. See [Localization](https://github.com/Kolyn090/MHFU-Reunited/wiki/Localization) for what is translated and what to expect.
+
 ## First launch and updates
 
 Check the interface and controls on your device. If you already have a hunter, make sure your expected save is present before playing or saving. The Files app is enabled in the patched game, but access to an older unpatched installation depends on that installation.
 
 Keep a copy of the original IPA and separate backups of your saves. A signing tool may change the app's installed identity, and changing that identity when updating can make iOS treat the game as a different installation.
 
-The patcher applies a set of improvements for your chosen device profile. You cannot turn individual changes on or off.
+The patcher applies a set of improvements for your chosen device profile. Apart from the Japanese option, you cannot turn individual changes on or off.
 
 ## If patching fails
 
@@ -37,6 +48,7 @@ The patcher applies a set of improvements for your chosen device profile. You ca
 | IPA is still encrypted | Use a supported decrypted copy of your own game. |
 | Unknown binary, version mismatch or unexpected patch bytes | Check the source version and edition. Start with the original supported IPA rather than an arbitrary modified file. Do not force the patch. |
 | Unsupported archive or Info.plist | Use the original supported archive structure. The browser patcher does not support ZIP64 input or an XML source Info.plist. |
+| Japanese is not offered | Select the iPad Air 11-inch profile. The other profiles do not have it yet. |
 | Browser runs out of memory or fails to download | Use a desktop Chromium-based browser and make sure there is sufficient memory and storage. |
 | Installation or signing fails | Check your sideloading method and iOS requirements. Do not delete an existing installation to solve the problem until the save is backed up. |
 
