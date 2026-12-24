@@ -16,6 +16,7 @@
 
 **Development**
 
+- [Log of Changes](https://github.com/Kolyn090/MHFU-Reunited/wiki/Log-of-Changes)
 - [Multiplayer Development Progress](https://github.com/Kolyn090/MHFU-Reunited/wiki/Multiplayer-Development-Progress)
 - [Roadmap and Collaboration](https://github.com/Kolyn090/MHFU-Reunited/wiki/Roadmap-and-Collaboration)
 
