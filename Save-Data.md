@@ -35,7 +35,7 @@ If the destination folder has not appeared, try opening the destination once wit
 | Direct native English iOS save copy to MHnet | Tested successfully as described above. |
 | Existing save in a publicly patched game | Preserve the original and use a consistent installation identity; never assume every signing or update path preserves the save. |
 | PPSSPP or PSP save conversion to iOS | Not supported by the public patcher. |
-| Existing save with the optional Japanese language | Japanese uses the same save format as the other languages. Make a backup first. |
+| Existing save with an added language (Japanese, Simplified or Traditional Chinese) | The added languages use the same save format as the original ones. Make a backup first. |
 | Save from the separate Japanese iOS release | Compatibility not established. |
 | Save preservation across all MHnet updates | More update testing needed. |
 | Save integrity during cross-platform multiplayer | Collected saves passed checks in selected tests; see [Multiplayer Development Progress](https://github.com/Kolyn090/MHFU-Reunited/wiki/Multiplayer-Development-Progress). |

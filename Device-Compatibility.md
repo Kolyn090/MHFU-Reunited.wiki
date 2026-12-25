@@ -16,13 +16,15 @@ These are the profile labels currently offered by the public patcher.
 | iPhone 16 / 17 | Generic profile based on the existing phone adjustments. |
 | iPad Air 11-inch | Additional native iPad layout and touch-control improvements; primarily tested on the iPad Air M2. |
 
-The graphics-engine efficiency improvement is included in all seven profiles. The finer interface corrections described on the [Interface and Controls](https://github.com/Kolyn090/MHFU-Reunited/wiki/Interface-and-Controls) page were developed and tested mainly on iPad Air M2. I haven't tested every model listed, every iOS version or every signing method.
+The graphics-engine efficiency improvement is included in all seven profiles. The finer interface corrections described on the [Interface and Controls](https://github.com/Kolyn090/MHFU-Reunited/wiki/Interface-and-Controls) page were developed and tested mainly on iPad Air M2. The Gallery correction is included in all seven profiles, but on iPhone it has only been checked on a computer. The Guild Card Close button is moved on iPad only. I haven't tested every model listed, every iOS version or every signing method.
 
 Other iPads still need testing. The iPad Air profile may not place controls correctly on devices with different screen dimensions. Do not assume that a larger iPad or a similarly named device has identical behavior.
 
-## Japanese language
+## Added languages
 
-The optional Japanese language is available for all seven profiles. It has only been played on two devices so far.
+Japanese, Simplified Chinese and Traditional Chinese are available for all seven profiles, in any combination. They have only been played on two devices so far.
+
+### Japanese
 
 | Profile | Tested on a device | Status |
 |---|---|---|
@@ -34,13 +36,23 @@ The optional Japanese language is available for all seven profiles. It has only 
 | iPhone 14 Pro Max / 15 Plus / 15 Pro Max | None | 🖥️ Checked on a computer only |
 | iPhone 16 / 17 | None | 🖥️ Checked on a computer only |
 
+### Simplified and Traditional Chinese
+
+| Profile | Tested on a device | Status |
+|---|---|---|
+| iPad Air 11-inch | iPad Air (M2) | 🟡 Earlier test builds with Japanese and Chinese were tested in game. The current wording is checked on a computer only. |
+| iPhone 12 / 13 / 14 | iPhone 12 | 🟡 Earlier test builds were tried briefly on the iPhone 12. The other models and the current wording are checked on a computer only. |
+| All other profiles | None | 🖥️ Checked on a computer only |
+
+Chinese without Japanese, and Traditional Chinese without Simplified Chinese, have not been played on a device yet.
+
 "Checked on a computer" means that I ran parts of the game's own code with the screen sizes of these devices. It covers things like the language screen, touch areas and text size. It does not show how the game really looks and plays on that device.
 
 ## Other considerations
 
 - The original FUPatch includes MFi controller-related support. I haven't tested every controller model or game situation.
 - A successful patch does not guarantee that the game will install or run on your device.
-- The standalone Japanese iOS edition is not a supported input. Japanese for the international edition is an option in the browser patcher. See [Localization](https://github.com/Kolyn090/MHFU-Reunited/wiki/Localization).
+- The standalone Japanese iOS edition is not a supported input. Japanese and Chinese for the international edition are options in the browser patcher. See [Localization](https://github.com/Kolyn090/MHFU-Reunited/wiki/Localization).
 - PSP and PPSSPP builds are not patch targets. The private [MHnet](https://github.com/Kolyn090/MHFU-Reunited/wiki/MHnet-Multiplayer) work concerns multiplayer compatibility with those hunters.
 
 If you encounter a problem, note your exact device, iOS version, selected profile and where the problem occurs. Do not share your IPA or save file publicly.

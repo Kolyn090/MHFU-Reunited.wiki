@@ -1,6 +1,6 @@
 # Getting Started
 
-The [MHFU Reunited browser patcher](https://kolyn090.github.io/MHFU-Reunited/) creates a patched copy of Monster Hunter Freedom Unite for iOS. It does not install the game or supply the original IPA. Japanese is available as an option. MHnet and Cheats are not included in the current public patcher.
+The [MHFU Reunited browser patcher](https://kolyn090.github.io/MHFU-Reunited/) creates a patched copy of Monster Hunter Freedom Unite for iOS. It does not install the game or supply the original IPA. Japanese, Simplified Chinese and Traditional Chinese are available as options. MHnet and Cheats are not included in the current public patcher.
 
 ## What you need
 
@@ -22,16 +22,16 @@ Back up any existing save **before** installing or updating the game. See [Save 
 
 The patching work happens in your browser tab. Your selected IPA is not uploaded to a server, and the original file is not modified. The website itself is served by GitHub Pages.
 
-## Add Japanese (optional)
+## Add languages (optional)
 
-Japanese is available for all device profiles. It is off by default, and you don't need any other file. It was tested on an iPad Air (M2) and an iPhone 12. See [Device Compatibility](https://github.com/Kolyn090/MHFU-Reunited/wiki/Device-Compatibility#japanese-language) for the other models.
+You can add Japanese (日本語), Simplified Chinese (简体中文) and Traditional Chinese (繁體中文), in any combination and for all device profiles. They are off by default, and you don't need any other file. See [Device Compatibility](https://github.com/Kolyn090/MHFU-Reunited/wiki/Device-Compatibility#added-languages) for what has been tested.
 
 1. Back up your save.
-2. Choose your IPA and select your device profile.
-3. Turn on **Add Japanese (日本語)**, then patch, sign and install as above. If you update an existing game, use the same app identity and don't delete the game first, because that also deletes its save.
-4. Choose 日本語 in OPTIONS. A new installation asks for the language at the first start.
+2. Choose your original IPA and select your device profile.
+3. Turn on the languages you want under **Additional languages**, then patch, sign and install as above. If you update an existing game, use the same app identity and don't delete the game first, because that also deletes its save.
+4. Choose the language in OPTIONS. A new installation asks for the language at the first start.
 
-To go back, choose one of the original languages in OPTIONS. See [Localization](https://github.com/Kolyn090/MHFU-Reunited/wiki/Localization) for what is translated and what to expect.
+To go back, choose one of the original languages in OPTIONS. To add or leave out a language later, patch your original IPA again. If the new game no longer has the language you last used, it starts in English. See [Localization](https://github.com/Kolyn090/MHFU-Reunited/wiki/Localization) for what is translated and what to expect.
 
 ## First launch and updates
 
@@ -39,7 +39,7 @@ Check the interface and controls on your device. If you already have a hunter, m
 
 Keep a copy of the original IPA and separate backups of your saves. A signing tool may change the app's installed identity, and changing that identity when updating can make iOS treat the game as a different installation.
 
-The patcher applies a set of improvements for your chosen device profile. Apart from the Japanese option, you cannot turn individual changes on or off.
+The patcher applies a set of improvements for your chosen device profile. Apart from the languages, you cannot turn individual changes on or off.
 
 ## If patching fails
 
@@ -48,7 +48,8 @@ The patcher applies a set of improvements for your chosen device profile. Apart 
 | IPA is still encrypted | Use a supported decrypted copy of your own game. |
 | Unknown binary, version mismatch or unexpected patch bytes | Check the source version and edition. Start with the original supported IPA rather than an arbitrary modified file. Do not force the patch. |
 | Unsupported archive or Info.plist | Use the original supported archive structure. The browser patcher does not support ZIP64 input or an XML source Info.plist. |
-| Japanese is not offered | Reload the page to get the newest version of the patcher. |
+| The additional languages are not offered | Reload the page to get the newest version of the patcher. |
+| Unknown binary after you add or leave out a language | Start again from your original IPA, not from an IPA that already has added languages. |
 | Browser runs out of memory or fails to download | Use a desktop Chromium-based browser and make sure there is sufficient memory and storage. |
 | Installation or signing fails | Check your sideloading method and iOS requirements. Do not delete an existing installation to solve the problem until the save is backed up. |
 

@@ -2,7 +2,7 @@
 
 ## What can I download today?
 
-The public patch for the supported international iOS version. The [browser patcher](https://kolyn090.github.io/MHFU-Reunited/) includes interface, touch-control and power-efficiency improvements, and an optional Japanese language. MHnet and Cheats are not publicly available.
+The public patch for the supported international iOS version. The [browser patcher](https://kolyn090.github.io/MHFU-Reunited/) includes interface, touch-control and power-efficiency improvements, and optional Japanese, Simplified Chinese and Traditional Chinese. MHnet and Cheats are not publicly available.
 
 ## Can I use the patch on a newer device?
 
@@ -16,9 +16,13 @@ The private MHnet build has successfully recognized and saved a hunter copied di
 
 It requires the original supported decrypted international iOS 1.00.11 game. An encrypted, differently modified or unsupported regional build may be rejected even if its version number looks right. See [Getting Started](https://github.com/Kolyn090/MHFU-Reunited/wiki/Getting-Started) for troubleshooting. The project does not provide downloads of the game.
 
-## Can I play in Japanese?
+## Can I play in Japanese or Chinese?
 
-Yes, on the international iOS version. Turn on **Add Japanese (日本語)** in the browser patcher. It was tested on an iPad Air (M2) and an iPhone 12, and only checked on a computer for the other models. This is not the same as compatibility with the separate Japanese edition, its saves or regional multiplayer differences. See [Localization](https://github.com/Kolyn090/MHFU-Reunited/wiki/Localization), including plans for Chinese.
+Yes, on the international iOS version. Turn on the languages you want under **Additional languages** in the browser patcher. They have been played on an iPad Air (M2) and an iPhone 12, and only checked on a computer for the other models. See [Device Compatibility](https://github.com/Kolyn090/MHFU-Reunited/wiki/Device-Compatibility#added-languages) for the details. Japanese on the international version is not the same as compatibility with the separate Japanese edition, its saves or regional multiplayer differences. See [Localization](https://github.com/Kolyn090/MHFU-Reunited/wiki/Localization).
+
+## Can I change the languages later?
+
+Yes. Patch your original IPA again with the languages you want, and install it over the existing game with the same app identity. Back up your save first. An IPA that already has added languages can't be patched again with different ones.
 
 ## Will online training be supported?
 

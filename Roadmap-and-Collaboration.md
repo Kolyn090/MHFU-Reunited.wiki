@@ -11,7 +11,7 @@ These are the things I'd like to work on next. They are future directions, not p
 | Multiplayer reliability | Test more hosting combinations, connection-loss recovery, long sessions and remaining gameplay interactions. |
 | Hall Chat | Basic chat works in private tests. Check more situations and privacy behavior. |
 | Japanese localization | Available for all device profiles. Collect corrections, and reports from iPhones other than the iPhone 12. |
-| Chinese localization | Start with Simplified Chinese. No Chinese language pack has been made yet. |
+| Chinese localization | Simplified and Traditional Chinese are available for all device profiles. Collect corrections, and reports from iPhones other than the iPhone 12. |
 | Cross-region gameplay | Explore whether hunters using different regional game editions could play together. Compatibility has not been established. |
 | Cheats | Private experimental work is on hold while I focus on other improvements. |
 | Save compatibility | Keep the iOS Files migration working and check that saves are preserved through updates. |

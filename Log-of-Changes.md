@@ -6,13 +6,22 @@ A development history of MHFU Reunited, built on FUPatch. Dates and labels descr
 - **Tested** — worked in the stated development tests; not a public release at that milestone.
 - **Experimental** — a prototype or change still awaiting meaningful gameplay or device testing; not a completed public release.
 
-Release and testing do not guarantee compatibility with every device or gameplay situation. MHnet multiplayer, Cheats and Chinese localization remain unreleased.
+Release and testing do not guarantee compatibility with every device or gameplay situation. MHnet multiplayer and Cheats remain unreleased.
+
+## December 25, 2026
+
+- **Released:** Added optional Simplified Chinese (简体中文) and Traditional Chinese (繁體中文) for all seven device profiles. Earlier test builds were played on iPad Air (M2) and, more briefly, on iPhone 12.
+- **Released:** Made Japanese, Simplified Chinese and Traditional Chinese independent choices in the browser patcher. The game offers only the languages you add.
+- **Released:** Refined quest, item, monster, weapon and skill terms in both Chinese translations. This final wording was checked offline only.
+- **Released:** Corrected the Gallery list on all seven device profiles: item names, the selection highlight and the scroll buttons line up with the panel again. Device-tested on iPad Air (M2) in a private build; iPhone profiles were checked offline only.
+- **Released:** Moved the Guild Card Close button away from the top edge of the screen on iPad only. iPhone keeps the original position.
 
 ## December 24, 2026
 
 - **Tested:** Confirmed Simplified Chinese selection at first launch and in Options, and persistence after restarting, on iPad Air (M2) and iPhone 12. Other device checks remain open.
 - **Experimental:** Refined 804 Simplified Chinese texts, including item and monster names and quest wording. In-game text and layout checks remain pending.
 - **Experimental:** Prepared and refined a Traditional Chinese (Taiwan) translation; game integration and device testing are pending.
+- **Tested:** Confirmed Traditional Chinese (繁體中文) in a private MHnet test build on iPad Air (M2), alongside the seven existing languages. Not publicly released.
 
 ## December 23, 2026
 

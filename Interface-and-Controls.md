@@ -2,7 +2,7 @@
 
 The original [FUPatch](https://github.com/Fairuzzzzz/FUPatch) already improves scaling, safe areas, analog controls, loading screens, map placement and the bow coating display, with support for Files access and MFi controller-related improvements. I've built on that work, with particular attention to the way the game's controls feel on an iPad.
 
-The additional changes below are available in the public patcher and were developed mainly for the iPad Air 11-inch (M2). See [Device Compatibility](https://github.com/Kolyn090/MHFU-Reunited/wiki/Device-Compatibility) before choosing a profile.
+The additional changes below are available in the public patcher and were developed mainly for the iPad Air 11-inch (M2). The Gallery correction applies to all seven device profiles; the Guild Card correction is iPad only. See [Device Compatibility](https://github.com/Kolyn090/MHFU-Reunited/wiki/Device-Compatibility) before choosing a profile.
 
 ## Touch controls
 
@@ -30,6 +30,16 @@ On iPad, some item and equipment lists were too close to the top of the screen. 
 The layout is intended to remain consistent while taking out, combining or selling items. Not every small menu is repositioned; some continue to use the original layout.
 
 The colons after the five elemental resistances on the status screen have also been aligned.
+
+## Gallery
+
+**All seven device profiles.** An earlier layout change had moved the panel of the Gallery list, but not its contents. The item names, the green selection highlight and the touch areas of the up and down buttons now line up with the panel again.
+
+I tested this on an iPad Air (M2) in a private build. On the iPhone profiles it has only been checked on a computer.
+
+## Guild Card
+
+**iPad only.** The Close button was very close to the top edge of the screen. It now sits lower, and its touch area moves with it. On iPhone the button keeps its original position until I can check the layout on a device.
 
 ## About the screenshots
 
