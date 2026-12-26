@@ -10,6 +10,11 @@ Release and testing do not guarantee compatibility with every device or gameplay
 
 ## December 25, 2026
 
+- **Released:** Corrective release: fixed a crash on all six iPhone profiles when opening the original online Gathering Hall. Earlier releases had this correction on iPad only. It does not restore online multiplayer. Device-tested on iPhone 12.
+- **Released:** Corrected overlapping materials in the Combine menu on iPad. After some starts of the app, the second material was drawn over the first, and parts of the Combine, Take Out and Sell menus could be misplaced. Device-tested on iPad Air (M2) in a private build.
+- **Released:** Extended the Guild Card Close button correction to all six iPhone profiles. The previous release had it on iPad only. Device-tested on iPhone 12.
+- **Tested:** Confirmed the Gallery corrections on iPhone 12 and, in a private build, on iPad Air (M2). The other iPhone profiles were checked offline only.
+- **Tested:** Confirmed the refined Chinese terms on iPhone 12 and, in a private build, on iPad Air (M2). All 367 terms are in both Chinese versions and were already part of the previous release. Not every text has been checked in the game.
 - **Released:** Added optional Simplified Chinese (简体中文) and Traditional Chinese (繁體中文) for all seven device profiles. Earlier test builds were played on iPad Air (M2) and, more briefly, on iPhone 12.
 - **Released:** Made Japanese, Simplified Chinese and Traditional Chinese independent choices in the browser patcher. The game offers only the languages you add.
 - **Released:** Refined quest, item, monster, weapon and skill terms in both Chinese translations. This final wording was checked offline only.

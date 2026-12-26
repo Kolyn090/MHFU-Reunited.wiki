@@ -29,7 +29,7 @@ These are two separate languages with their own wording. Traditional Chinese use
 
 Monster Hunter Freedom Unite has no official Chinese version that I know of. The texts are unofficial translations. I prepared them with the help of AI, using official Chinese Monster Hunter terms where I could find them, and refined many names and lines by hand. They have not been fully reviewed in the game, so there may be mistakes. Corrections are very welcome.
 
-I tested Chinese with earlier private test builds on an iPad Air (M2) and, more briefly, on an iPhone 12. The current wording has only been checked on a computer so far, and so have Chinese without Japanese and all other models. See [Device Compatibility](https://github.com/Kolyn090/MHFU-Reunited/wiki/Device-Compatibility#added-languages).
+I tested the current Chinese texts on an iPad Air (M2), in a private build, and on an iPhone 12, but not every quest, menu or conversation. All other models have only been checked on a computer, and so has Chinese without Japanese. See [Device Compatibility](https://github.com/Kolyn090/MHFU-Reunited/wiki/Device-Compatibility#added-languages).
 
 Chinese characters are drawn with a font that is already part of iOS. No font is included in the patch. If iOS does not provide a suitable font, the game does not offer that Chinese language.
 

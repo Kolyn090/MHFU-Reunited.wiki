@@ -2,7 +2,7 @@
 
 The original [FUPatch](https://github.com/Fairuzzzzz/FUPatch) already improves scaling, safe areas, analog controls, loading screens, map placement and the bow coating display, with support for Files access and MFi controller-related improvements. I've built on that work, with particular attention to the way the game's controls feel on an iPad.
 
-The additional changes below are available in the public patcher and were developed mainly for the iPad Air 11-inch (M2). The Gallery correction applies to all seven device profiles; the Guild Card correction is iPad only. See [Device Compatibility](https://github.com/Kolyn090/MHFU-Reunited/wiki/Device-Compatibility) before choosing a profile.
+The additional changes below are available in the public patcher and were developed mainly for the iPad Air 11-inch (M2). The Gallery and Guild Card corrections apply to all seven device profiles. See [Device Compatibility](https://github.com/Kolyn090/MHFU-Reunited/wiki/Device-Compatibility) before choosing a profile.
 
 ## Touch controls
 
@@ -29,17 +29,27 @@ On iPad, some item and equipment lists were too close to the top of the screen. 
 
 The layout is intended to remain consistent while taking out, combining or selling items. Not every small menu is repositioned; some continue to use the original layout.
 
+**Combine on iPad.** Until the corrective release of December 25, 2026, the second material could be drawn over the first one, and in the same way parts of the Combine, Take Out and Sell menus could be too high. It depended on where iOS placed the game in memory, so it appeared after some starts of the app and not after others. The menus now look the same after every start. If your iPad game was patched before this release, patch it again to get this correction.
+
 The colons after the five elemental resistances on the status screen have also been aligned.
 
 ## Gallery
 
 **All seven device profiles.** An earlier layout change had moved the panel of the Gallery list, but not its contents. The item names, the green selection highlight and the touch areas of the up and down buttons now line up with the panel again.
 
-I tested this on an iPad Air (M2) in a private build. On the iPhone profiles it has only been checked on a computer.
+I tested this on an iPad Air (M2), in a private build, and on an iPhone 12. On the other iPhone profiles it has only been checked on a computer.
 
 ## Guild Card
 
-**iPad only.** The Close button was very close to the top edge of the screen. It now sits lower, and its touch area moves with it. On iPhone the button keeps its original position until I can check the layout on a device.
+**All seven device profiles.** The Close button was very close to the top edge of the screen. It now sits lower, and its touch area moves with it. The first version of this correction was for iPad only; iPhone followed with the corrective release of December 25, 2026.
+
+I tested it on an iPad Air (M2), in a private build, and on an iPhone 12. On the other iPhone profiles it has only been checked on a computer.
+
+## Online Gathering Hall
+
+**All seven device profiles.** Opening the original online Gathering Hall could close the game on newer iOS versions. This was corrected on iPad in November, but the iPhone profiles did not get the correction until the corrective release of December 25, 2026. I tested it on an iPhone 12.
+
+This only prevents the crash. The original online service is gone, so choosing a room still ends with a communication error. If your iPhone game was patched before this release, patch it again to get this correction.
 
 ## About the screenshots
 

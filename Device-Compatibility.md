@@ -16,7 +16,7 @@ These are the profile labels currently offered by the public patcher.
 | iPhone 16 / 17 | Generic profile based on the existing phone adjustments. |
 | iPad Air 11-inch | Additional native iPad layout and touch-control improvements; primarily tested on the iPad Air M2. |
 
-The graphics-engine efficiency improvement is included in all seven profiles. The finer interface corrections described on the [Interface and Controls](https://github.com/Kolyn090/MHFU-Reunited/wiki/Interface-and-Controls) page were developed and tested mainly on iPad Air M2. The Gallery correction is included in all seven profiles, but on iPhone it has only been checked on a computer. The Guild Card Close button is moved on iPad only. I haven't tested every model listed, every iOS version or every signing method.
+The graphics-engine efficiency improvement is included in all seven profiles. The finer interface corrections described on the [Interface and Controls](https://github.com/Kolyn090/MHFU-Reunited/wiki/Interface-and-Controls) page were developed and tested mainly on iPad Air M2. The Gallery and Guild Card corrections are included in all seven profiles. They were tested on an iPad Air (M2) and an iPhone 12, and checked on a computer for the other profiles. The Combine correction concerns the iPad profile only. I haven't tested every model listed, every iOS version or every signing method.
 
 Other iPads still need testing. The iPad Air profile may not place controls correctly on devices with different screen dimensions. Do not assume that a larger iPad or a similarly named device has identical behavior.
 
@@ -40,8 +40,8 @@ Japanese, Simplified Chinese and Traditional Chinese are available for all seven
 
 | Profile | Tested on a device | Status |
 |---|---|---|
-| iPad Air 11-inch | iPad Air (M2) | 🟡 Earlier test builds with Japanese and Chinese were tested in game. The current wording is checked on a computer only. |
-| iPhone 12 / 13 / 14 | iPhone 12 | 🟡 Earlier test builds were tried briefly on the iPhone 12. The other models and the current wording are checked on a computer only. |
+| iPad Air 11-inch | iPad Air (M2) | 🟡 Tested in game in a private build with the same Chinese texts. Not every quest, menu or conversation has been checked. |
+| iPhone 12 / 13 / 14 | iPhone 12 | 🟡 The current texts were tested in game on the iPhone 12, but not every quest, menu or conversation. The other models are checked on a computer only. |
 | All other profiles | None | 🖥️ Checked on a computer only |
 
 Chinese without Japanese, and Traditional Chinese without Simplified Chinese, have not been played on a device yet.
